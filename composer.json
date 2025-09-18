@@ -1,0 +1,6 @@
+{
+    "name": "auditiq-org/claim",
+    "description": "Empty package to claim vendor name",
+    "type": "metapackage",
+    "require": {}
+}
